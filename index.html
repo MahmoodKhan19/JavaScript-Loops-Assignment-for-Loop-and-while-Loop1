@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Assignment</title>
+</head>
+<body>
+    
+</body>
+<script>
+    
+// FOR LOOP TASKS
+
+
+console.log("FOR LOOP TASKS");
+
+// 1. Numbers 1 to 10
+for (let i = 1; i <= 10; i++) {
+    console.log(i);
+}
+
+// 2. Even numbers 1 to 20
+for (let i = 1; i <= 20; i++) {
+    if (i % 2 === 0) {
+        console.log(i);
+    }
+}
+
+// 3. Table of 5
+for (let i = 1; i <= 10; i++) {
+    console.log("5 x " + i + " = " + (5 * i));
+}
+
+// 4. Sum 1 to 50
+let sum = 0;
+for (let i = 1; i <= 50; i++) {
+    sum = sum + i;
+}
+console.log("Sum =", sum);
+
+// 5. Reverse 10 to 1
+for (let i = 10; i >= 1; i--) {
+    console.log(i);
+}
+
+
+// =========================
+// WHILE LOOP TASKS
+// =========================
+
+console.log("WHILE LOOP TASKS");
+
+// 1. Numbers 1 to 10
+let i = 1;
+while (i <= 10) {
+    console.log(i);
+    i++;
+}
+
+// 2. Odd numbers 1 to 20
+i = 1;
+while (i <= 20) {
+    if (i % 2 !== 0) {
+        console.log(i);
+    }
+    i++;
+}
+
+// 3. Sum 1 to 100
+i = 1;
+let total = 0;
+while (i <= 100) {
+    total = total + i;
+    i++;
+}
+console.log("Sum =", total);
+
+// 4. Reverse 10 to 1
+i = 10;
+while (i >= 1) {
+    console.log(i);
+    i--;
+}
+
+// 5. Password checker (browser)
+let password = "";
+while (password !== "admin123") {
+    password = prompt("Enter password:");
+}
+console.log("Access granted!");
+</script>
+</html>
